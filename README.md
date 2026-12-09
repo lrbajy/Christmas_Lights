@@ -92,15 +92,3 @@ Want to use your home Wi-Fi instead? Set `USE_AP` to `false` in the code, enter 
 * If an LED stays off, check its direction and resistor
 * The melodies were written by hand from the standard tunes, so some notes may sound slightly off
 * Some buzzers are much quieter than others, so low volume does not always mean something is broken
-
-## Project Goal
-
-This project is mainly a fun hardware-based ESP32 music example.
-The important part is having the basic components ready:
-
-* ESP32
-* passive buzzer
-* 6 LEDs with resistors
-* breadboard
-* jumper wires
-* USB cable
